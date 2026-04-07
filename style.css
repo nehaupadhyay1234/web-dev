@@ -1,0 +1,63 @@
+nav.scrolled {
+    background-color: #444;
+}
+
+nav u1 {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+ nav u1 li {
+     margin: 0 20px;
+ }
+ nav u1 li a {
+     text-decoration: none;
+     color: white;
+     font-size: 18px;
+     transition: color 0.3s
+     ease;
+ }
+ nav u1 li a:hover {
+     color: #f39c12
+ }
+ .content {
+     margin-top: 80px;
+     padding: 20px;
+     text-align: center;
+ }
+ section {
+     margin: 100px 0;
+ }
+ </style>
+ </head>
+ <body>
+
+ <nav id="navbar">
+ <u1>
+  <li><a
+  href="#about">About</a></li>
+          <li><a
+ href="#services">Services</a></li>
+            <li><a
+href="#contact">Contact</a></li>
+</u1>
+</nav>
+<div class="content">
+<section id="home">
+   <h2>Home Section</h2>
+   <P>Welcome to the home section!</p>
+   </section>
+
+   <section id="about">
+   <h2>About Section</h2>
+   <p>Learn more about us!</p>
+   </section>
+   <section id="services">
+   <h2>Service section</h2>
+   <p>Discover our services!</p>
+     </section>
+     </div>
+
+     <script>
